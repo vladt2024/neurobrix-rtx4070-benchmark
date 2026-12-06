@@ -1,0 +1,63 @@
+modelo,vuelta,calentamiento,codigo,prompt,segundos,w_media,w_max,wh,uso_media,temp_max,vram_max_mib
+tinyllama,0,1,0,Write a story about the sea.,26.07,40.4,55.13,0.2925,23.8,55.0,3255.0
+tinyllama,1,0,0,Write an essay about solar energy.,20.55,46.3,54.09,0.2641,28.5,58.0,3253.0
+tinyllama,2,0,0,Explain in detail an old city.,18.43,46.6,54.83,0.2383,28.9,60.0,3255.0
+tinyllama,3,0,0,Write a story about a robot.,20.6,47.6,56.0,0.2725,29.6,61.0,3253.0
+tinyllama,4,0,0,Describe the sea.,19.85,45.9,54.5,0.253,32.9,54.0,3253.0
+tinyllama,5,0,0,Write a story about a robot.,20.52,45.1,52.64,0.257,29.6,49.0,3255.0
+tinyllama,6,0,0,Explain in detail solar energy.,14.34,43.6,52.0,0.1737,29.9,50.0,3253.0
+tinyllama,7,0,0,Write a story about solar energy.,19.17,45.2,52.83,0.2408,31.4,53.0,3257.0
+tinyllama,8,0,0,Describe solar energy.,10.26,42.4,53.71,0.1209,28.2,54.0,3255.0
+tinyllama,9,0,0,Describe a train.,14.67,44.8,54.53,0.1825,32.5,56.0,3255.0
+tinyllama,10,0,0,Write a story about an old city.,21.01,46.6,56.7,0.2722,31.8,59.0,3257.0
+tinyllama,11,0,0,Describe the desert.,18.24,47.1,55.91,0.2388,29.5,61.0,3257.0
+tinyllama,12,0,0,Write an essay about an old city.,20.49,46.2,55.46,0.2633,31.6,58.0,3255.0
+tinyllama,13,0,0,Explain in detail the desert.,21.49,43.1,54.37,0.2575,31.8,50.0,3255.0
+tinyllama,14,0,0,Write a story about a robot.,20.59,44.7,53.23,0.2557,30.4,50.0,3255.0
+tinyllama,15,0,0,Describe a robot.,17.76,44.3,52.9,0.2183,31.2,53.0,3255.0
+tinyllama,16,0,0,Write an essay about the desert.,20.37,46.0,54.54,0.2606,29.3,55.0,3229.0
+tinyllama,17,0,0,Write an essay about the sea.,20.77,46.3,53.74,0.2671,30.1,58.0,3229.0
+tinyllama,18,0,0,Describe a robot.,17.25,45.5,54.39,0.218,29.2,60.0,3229.0
+tinyllama,19,0,0,Describe a robot.,20.66,46.9,55.8,0.2691,30.4,61.0,3233.0
+tinyllama,20,0,0,Write an essay about the desert.,20.63,44.3,53.65,0.254,32.3,54.0,3235.0
+tinyllama,21,0,0,Explain in detail a robot.,17.16,42.9,52.26,0.2046,33.4,48.0,3235.0
+tinyllama,22,0,0,Write a story about solar energy.,21.34,42.9,51.61,0.2546,31.7,51.0,3235.0
+tinyllama,23,0,0,Write an essay about a robot.,20.49,44.8,53.58,0.2548,32.3,54.0,3235.0
+tinyllama,24,0,0,Explain in detail a robot.,20.48,45.6,53.32,0.2595,33.1,56.0,3235.0
+tinyllama,25,0,0,Describe a train.,18.19,46.4,54.66,0.2345,31.5,59.0,3233.0
+tinyllama,26,0,0,Describe the desert.,19.17,46.0,54.09,0.2452,31.4,60.0,3233.0
+tinyllama,27,0,0,Explain in detail the desert.,20.79,47.3,54.96,0.2733,30.9,61.0,3233.0
+tinyllama,28,0,0,Write an essay about solar energy.,20.78,44.2,52.99,0.255,31.6,53.0,3235.0
+tinyllama,29,0,0,Write an essay about a robot.,21.19,41.9,50.29,0.2463,32.4,50.0,3237.0
+tinyllama,30,0,0,Explain in detail solar energy.,20.94,43.3,52.08,0.252,32.1,53.0,3235.0
+sana,0,1,0,a mountain village in winter,13.57,66.5,198.52,0.2506,28.3,73.0,11725.0
+sana,1,0,0,a forest in the rain,5.66,114.9,198.12,0.1807,61.6,71.0,11747.0
+sana,2,0,0,a market photorealistic,5.76,114.3,196.97,0.183,63.6,69.0,11750.0
+sana,3,0,0,a lighthouse at night,5.61,121.7,196.57,0.1898,72.6,67.0,11750.0
+sana,4,0,0,a market in the rain,5.62,119.8,197.57,0.187,68.5,68.0,11750.0
+sana,5,0,0,a harbor at night,5.77,124.4,196.93,0.1994,69.6,67.0,11750.0
+sana,6,0,0,a harbor in the rain,6.01,115.6,198.07,0.1928,65.2,67.0,11750.0
+sana,7,0,0,a forest in the rain,5.78,131.3,197.5,0.2106,73.8,67.0,11750.0
+sana,8,0,0,a harbor at night,5.61,126.5,195.89,0.1972,70.1,67.0,11750.0
+sana,9,0,0,a lighthouse photorealistic,5.78,108.6,198.12,0.1743,58.3,67.0,11750.0
+sana,10,0,0,a futuristic city at night,5.6,115.6,197.58,0.1798,60.6,67.0,11750.0
+sana,11,0,0,a market in winter,5.77,110.9,197.98,0.1776,56.6,67.0,11750.0
+sana,12,0,0,a forest photorealistic,5.63,119.3,198.57,0.1867,72.8,66.0,11750.0
+sana,13,0,0,a forest at night,5.78,108.8,196.95,0.1746,59.7,67.0,11750.0
+sana,14,0,0,a futuristic city at night,5.61,120.8,197.42,0.1881,69.3,67.0,11750.0
+sana,15,0,0,a mountain village photorealistic,5.63,118.7,197.14,0.1854,68.5,66.0,11750.0
+sana,16,0,0,a lighthouse oil painting,5.77,124.8,197.54,0.1999,69.8,67.0,11750.0
+sana,17,0,0,a futuristic city photorealistic,5.61,121.2,196.51,0.1889,69.0,67.0,11750.0
+sana,18,0,0,a lighthouse in winter,5.6,128.7,197.78,0.2,60.2,66.0,11750.0
+sana,19,0,0,a lighthouse in winter,5.59,116.1,197.47,0.1801,60.2,67.0,11750.0
+sana,20,0,0,a futuristic city at night,5.79,106.0,197.15,0.1705,60.6,67.0,11750.0
+sana,21,0,0,a mountain village oil painting,5.62,119.5,198.61,0.1865,69.6,66.0,11750.0
+sana,22,0,0,a forest at sunset,5.78,108.8,196.48,0.1747,59.2,67.0,11750.0
+sana,23,0,0,a harbor at sunset,5.78,118.1,197.68,0.1898,70.4,67.0,11750.0
+sana,24,0,0,a mountain village photorealistic,5.65,114.3,196.32,0.1793,59.7,67.0,11750.0
+sana,25,0,0,a mountain village photorealistic,5.76,120.5,196.45,0.1929,69.4,66.0,11750.0
+sana,26,0,0,a forest oil painting,5.78,113.5,196.92,0.1822,67.9,67.0,11750.0
+sana,27,0,0,a harbor in winter,5.79,123.0,197.14,0.1979,65.5,67.0,11750.0
+sana,28,0,0,a forest oil painting,5.63,115.7,197.56,0.1808,59.8,67.0,11751.0
+sana,29,0,0,a forest oil painting,47.48,75.7,198.55,0.9977,36.1,67.0,11779.0
+sana,30,0,0,a futuristic city oil painting,5.78,125.7,197.6,0.202,67.2,67.0,11414.0

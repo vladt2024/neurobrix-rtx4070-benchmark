@@ -1,0 +1,11 @@
+Reposo: 12.9 W
+tinyllama: 30 vueltas validas
+  segundos: media 19.1680, desviacion 3.0946
+  w_media: media 44.1400, desviacion 1.4642
+  w_max: media 53.3387, desviacion 1.1536
+  wh: media 0.2356, desviacion 0.0415
+sana: 30 vueltas validas
+  segundos: media 5.6940, desviacion 0.0829
+  w_media: media 119.8067, desviacion 5.4419
+  w_max: media 196.7680, desviacion 0.5662
+  wh: media 0.1894, desviacion 0.0082
