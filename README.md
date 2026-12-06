@@ -74,6 +74,10 @@ Close everything that uses the GPU and do not touch the PC while it runs. Each r
 
 Raw `nvidia-smi` samples and logs are not published.
 
+## Discussion
+
+- NeuroBrix Discussions, Show and tell: https://github.com/orgs/NeuroBrix/discussions/134 (results from other cards and OSes are welcome there)
+
 ## Related NeuroBrix issues
 
 - NeuroBrix/neurobrix#34 (WDDM profile, Triton on Ada)
